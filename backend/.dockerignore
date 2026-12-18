@@ -1,0 +1,4 @@
+*.exe
+.env*
+**/testdata
+**/*_test.go

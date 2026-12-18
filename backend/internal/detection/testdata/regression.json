@@ -1,0 +1,465 @@
+{
+  "confidence": [
+    {
+      "details": {},
+      "expected": {
+        "anomaly_confidence_factors": [
+          "single_market_component",
+          "repeated_episode_signals",
+          "holder_not_checked"
+        ],
+        "anomaly_confidence_level": "low",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 8.0
+      },
+      "score": 0,
+      "sources": [
+        "binance_spot"
+      ],
+      "types": [
+        "price_move"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 80,
+          "status": "found"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_strong",
+          "multiple_market_components",
+          "repeated_episode_signals",
+          "holder_confirmed",
+          "holder_high_confidence"
+        ],
+        "anomaly_confidence_level": "medium",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 63.3
+      },
+      "score": 70,
+      "sources": [
+        "binance_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "no_activity"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_confirmed",
+          "three_market_components",
+          "multi_source_confirmation",
+          "repeated_episode_signals",
+          "holder_checked_no_activity"
+        ],
+        "anomaly_confidence_level": "medium",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 46.0
+      },
+      "score": 40,
+      "sources": [
+        "binance_spot",
+        "bybit_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike",
+        "volatility_spike"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "deduplicated"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_strong",
+          "single_market_component",
+          "multi_source_confirmation",
+          "repeated_episode_signals",
+          "holder_deduplicated"
+        ],
+        "anomaly_confidence_level": "medium",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 48.25
+      },
+      "score": 65,
+      "sources": [
+        "binance_spot",
+        "bybit_spot"
+      ],
+      "types": [
+        "price_move"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "native_asset"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_extreme",
+          "multiple_market_components",
+          "broad_source_confirmation",
+          "repeated_episode_signals",
+          "holder_contract_unavailable"
+        ],
+        "anomaly_confidence_level": "medium",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 69.25
+      },
+      "score": 85,
+      "sources": [
+        "binance_spot",
+        "bybit_spot",
+        "mexc_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "no_contract"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_extreme",
+          "three_market_components",
+          "broad_source_confirmation",
+          "repeated_episode_signals",
+          "holder_contract_unavailable"
+        ],
+        "anomaly_confidence_level": "high",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 79.0
+      },
+      "score": 100,
+      "sources": [
+        "binance_spot",
+        "bybit_spot",
+        "mexc_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike",
+        "volatility_spike"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "provider_error"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "single_market_component",
+          "repeated_episode_signals",
+          "holder_provider_unavailable"
+        ],
+        "anomaly_confidence_level": "low",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 23.75
+      },
+      "score": 35,
+      "sources": [
+        "binance_spot"
+      ],
+      "types": [
+        "price_move"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "history_unavailable"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "multiple_market_components",
+          "repeated_episode_signals",
+          "holder_provider_unavailable"
+        ],
+        "anomaly_confidence_level": "low",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 31.0
+      },
+      "score": 39.99,
+      "sources": [
+        "binance_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "provider_limited"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_extreme",
+          "three_market_components",
+          "multi_source_confirmation",
+          "repeated_episode_signals",
+          "holder_provider_unavailable"
+        ],
+        "anomaly_confidence_level": "medium",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 66.5
+      },
+      "score": 90,
+      "sources": [
+        "binance_spot",
+        "bybit_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike",
+        "volatility_spike"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "pending"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_confirmed",
+          "single_market_component",
+          "multi_source_confirmation",
+          "repeated_episode_signals",
+          "holder_pending"
+        ],
+        "anomaly_confidence_level": "low",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 42.3
+      },
+      "score": 54,
+      "sources": [
+        "binance_spot",
+        "bybit_spot"
+      ],
+      "types": [
+        "price_move"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 60,
+          "status": "found"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_confirmed",
+          "multiple_market_components",
+          "broad_source_confirmation",
+          "repeated_episode_signals",
+          "holder_confirmed",
+          "holder_medium_confidence"
+        ],
+        "anomaly_confidence_level": "medium",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 66.4
+      },
+      "score": 44,
+      "sources": [
+        "binance_spot",
+        "bybit_spot",
+        "mexc_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike"
+      ]
+    },
+    {
+      "details": {
+        "holder_analysis": {
+          "confidence_score": 30,
+          "status": "found"
+        }
+      },
+      "expected": {
+        "anomaly_confidence_factors": [
+          "market_score_strong",
+          "three_market_components",
+          "broad_source_confirmation",
+          "repeated_episode_signals",
+          "holder_confirmed",
+          "holder_low_confidence"
+        ],
+        "anomaly_confidence_level": "high",
+        "anomaly_confidence_model_version": 1,
+        "anomaly_confidence_score": 74.05
+      },
+      "score": 65,
+      "sources": [
+        "binance_spot",
+        "bybit_spot",
+        "mexc_spot"
+      ],
+      "types": [
+        "price_move",
+        "volume_spike",
+        "volatility_spike"
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "raw": -1,
+      "score": 0.0,
+      "severity": "low"
+    },
+    {
+      "raw": 0,
+      "score": 0.0,
+      "severity": "low"
+    },
+    {
+      "raw": 7,
+      "score": 32.219,
+      "severity": "low"
+    },
+    {
+      "raw": 10.3,
+      "score": 43.573,
+      "severity": "medium"
+    },
+    {
+      "raw": 25,
+      "score": 75.0648,
+      "severity": "high"
+    },
+    {
+      "raw": 35,
+      "score": 85.6933,
+      "severity": "critical"
+    },
+    {
+      "raw": 45,
+      "score": 91.7915,
+      "severity": "critical"
+    },
+    {
+      "raw": 60,
+      "score": 96.4326,
+      "severity": "critical"
+    },
+    {
+      "raw": 150,
+      "score": 99.976,
+      "severity": "critical"
+    }
+  ],
+  "z": [
+    {
+      "values": [],
+      "want": 0.0,
+      "x": 1
+    },
+    {
+      "values": [
+        1,
+        1.1,
+        0.9,
+        1,
+        1.05
+      ],
+      "want": 13.489815189531893,
+      "x": 2
+    },
+    {
+      "values": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "want": 4.618802153517007,
+      "x": 3
+    },
+    {
+      "values": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "want": -12.0,
+      "x": 0
+    },
+    {
+      "values": [
+        0,
+        0,
+        0
+      ],
+      "want": 0.0,
+      "x": 0
+    },
+    {
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "want": 12.0,
+      "x": 10
+    },
+    {
+      "values": [
+        0,
+        1e-06,
+        -1e-06
+      ],
+      "want": 20.0,
+      "x": 1
+    },
+    {
+      "values": [
+        0,
+        1e-06,
+        -1e-06
+      ],
+      "want": -20.0,
+      "x": -1
+    }
+  ]
+}
